@@ -1,11 +1,11 @@
 # NeorClearCache
 
-[![Latest Version](https://img.shields.io/badge/version-1.0.0-blue.svg)](CHANGELOG.md)
-[![Matomo Version](https://img.shields.io/badge/matomo-%3E%3D%205.0.0-orange.svg)](https://matomo.org)
+[![Latest Version](https://img.shields.io/badge/version-1.0.1-blue.svg)](CHANGELOG.md)
+[![Matomo Version](https://img.shields.io/badge/matomo-5.x%20%7C%206.x-orange.svg)](https://matomo.org)
 [![PHP Version](https://img.shields.io/badge/php-%3E%3D%208.1-777bb4.svg)](https://php.net)
 [![License: GPL v3+](https://img.shields.io/badge/license-GPL--3.0--or--later-green.svg)](LICENSE)
 
-A Matomo 5 plugin that adds a **Clear cache** button under **Administration → System → Clear cache**, allowing administrators to purge the Matomo cache directly from the web interface without requiring terminal or SSH access.
+A plugin for Matomo 5 and 6 that adds a **Clear cache** button under **Administration → System → Clear cache**, allowing administrators to purge the Matomo cache directly from the web interface without requiring terminal or SSH access.
 
 ![NeorClearCache in Matomo System Menu](screenshots/clear-cache.png)
 
@@ -35,7 +35,7 @@ php console cache:clear
 
 ## Requirements
 
-- **Matomo**: `>= 5.0.0, < 6.0.0` (tested on Matomo `5.14.x`)
+- **Matomo**: `>= 5.0.0, < 7.0.0` (tested on Matomo `5.14.x` and `6.0.1`)
 - **PHP**: `>= 8.1.0`
 
 ---

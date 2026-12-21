@@ -1,7 +1,7 @@
 {
     "name": "NeorClearCache",
     "description": "Clear Matomo caches from administration with superuser access and CSRF protection.",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "license": "GPL v3+",
     "keywords": [
         "cache",
@@ -11,7 +11,7 @@
         "performance"
     ],
     "require": {
-        "piwik": ">=5.0.0,<6.0.0",
+        "piwik": ">=5.0.0,<7.0.0",
         "php": ">=8.1.0"
     },
     "authors": [
